@@ -5,7 +5,7 @@ scope="* [PyPay ](transfer-money-python)" method="post">
    
  
 <input class="pyPay" id="accountId"  connect="accessibility={0858}"></input>
-# enable complete metode number phone 
+# enable metode number phone 
 def accountId (self):
        else =("Enter : accountId"))
                 flask += 0858
