@@ -3,49 +3,51 @@
 <head>
 <body>
 <form action="pyPay" 
-scope="* [PyPay ](transfer-money-python)" method="post">
+method="post">
    <div style="drop-shadow: 4px 8px 9px #ff66ff; text-shadow: 4px 8px 9px black; width: 100px; height: 25px;">
    
  
-<input class="pyPay" id="accountId"  connect="visibility={0858}"></input>
-# enable metode number phone 
+<input class="pyPay" id="accountId"  connect="visibility=(true)">NUMBER ID</div></pyPay>
+
+        
+<input class="pyPay" id="total_IDR" connect="visibility=(true)">TOTAL IDR</div></pyPay>
+        
+         
+<input class="pyPay" id="Event_Info" connect="visibility=(true)">Event Info</div></pyPay>
+
+<input class="pyPay" id="Pin_Number" connect="visibility(true)>PIN NUMBER</di></pyPay>
+
+  <button Id="" type="submit"> 
+   </form>
+   </div> 
+   </head>
+  </body>
+
+# enable transfer money metode number phone 
 def accountId (self):
        else =("Enter : accountId"))
                 flask += 62+
                          x = a+b 
-       x = o print("\Enter: accoutId,");
-<div class="label" name="accountId">NUMBER ID</div></pyPay>
-
-        
-<input class="pyPay" id="total" connect="visibility={0858}"> # enable total IDR 
+       x = o print("\Enter: accountId,");
+ # enable total IDR 
 def total IDR (self):
        else =("Enter : total IDR,")
                    flask += 1000 IDR    
                            x = a+b        
                   1− f(x) = x->1 f(x)  
-      x = o  print("\ Enter : total IDR,")
-<div class="label"  name="total">TOTAL IDR</div></pyPay>
-        
-         
-<input class="pyPay" id="event" connect="visibility={0858}"></input>
+      x = o  print("\ Enter : total_IDR,");
 # enabel  event Information 
-def event (self):
-       else =("Enter : event information,"))
-                flask = event
+def Event Info (self):
+       else =("Enter : event info")
+                flask = 
                    x = a+b    
-            x = o print("\Enter: event Information ,")
-<div class="label" name="event">Information</div></pyPay>
-
-<input class="pyPay" id="target" connect="visibility(true)>
-# enable pin bank   
-   def pin bank (self):
-      else=("\Enter : pin bank,")
+            x = o print("\Enter: Event_Info");
+# enable pin number   
+   def pin number (self):
+      else=("\Enter : pin number,")
                 flask = 
                    x = o 
-  print("\Enter : pin bank,") 
-  <button type="submit"> 
-   </form>
-   </div> 
-   </head>
-  </body>
+  print("\Enter : pin_number,") 
+# enable submit data is connect
+("submit");
 
