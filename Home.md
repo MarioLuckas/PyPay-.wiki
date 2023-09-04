@@ -2,11 +2,13 @@
 <doctype html>
 <head>
 <body>
-<form action="pyPay" 
-method="post">
-   <div style="drop-shadow: 4px 8px 9px #ff66ff; text-shadow: 4px 8px 9px black; width: 100px; height: 25px;">
+<titel>PaymentMethod Metode Number Phone Is Connect visibility: GOPAY, DANA, OVO</titel>
+
+   <style type="text/css"><div style="drop-shadow: 4px 8px 9px #ff66ff; text-shadow: 4px 8px 9px black; width: 100px; height: 25px;">
    
  
+<form action="pyPay" 
+method="post">
 <input class="pyPay" id="accountId"  connect="visibility=(true)">NUMBER ID</div></pyPay>
 
         
@@ -26,7 +28,7 @@ method="post">
 # enable transfer money metode number phone 
 def accountId (self):
        else =("Enter : accountId"))
-                flask += 62+
+                flask = +62
                          x = a+b 
        x = o print("\Enter: accountId,");
  # enable total IDR 
