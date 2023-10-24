@@ -4,7 +4,8 @@
 <body>
 <titel>PaymentMethod Metode Number Phone Is Connect visibility: GOPAY, DANA, OVO</titel>
 
-   <style type="text/css">    <link rel="styleeshe" href="https://www.gstatic.com/"><div style="drop-shadow: 4px 8px 9px #ff66ff; text-shadow: 4px 8px 9px black; width: 100px; height: 25px;">
+   <style type="text/css">    
+<link rel="styleeshe" href="https://www.gstatic.com/"><div style="drop-shadow: 4px 8px 9px #ff66ff; text-shadow: 4px 8px 9px black; width: 100px; height: 25px;">
    
  
 <form action="pyPay" 
