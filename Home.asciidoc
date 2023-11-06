@@ -26,31 +26,5 @@ method="post">
    </head>
   </body>
 
-# enable transfer money metode number phone 
-def accountId (self):
-       else =("Enter : accountId"))
-                flask = +62
-                         x = a+b 
-       x = o print("\Enter: accountId,");
- # enable total IDR 
-def total IDR (self):
-       else =("Enter : total IDR,")
-                   flask += 1000 IDR    
-                           x = a+b        
-                  1− f(x) = x->1 f(x)  
-      x = o  print("\ Enter : total_IDR,");
-# enabel  event Information 
-def Event Info (self):
-       else =("Enter : event info")
-                flask = 
-                   x = a+b    
-            x = o print("\Enter: Event_Info");
-# enable pin number   
-   def pin number (self):
-      else=("\Enter : pin number,")
-                flask = 
-                   x = o 
-  print("\Enter : pin_number,") 
-# enable submit data is connect
-("submit");
+
 
